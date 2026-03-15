@@ -32,6 +32,8 @@ Examples:
 ./gradlew :app:assembleRemoteOnlyDebug
 ```
 
+Windows setup and the exact SDK/packages used for a successful local build are documented in `docs/android/quickstart.md`.
+
 Open in Android Studio (macOS):
 
 ```bash
